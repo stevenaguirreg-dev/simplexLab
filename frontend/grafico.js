@@ -55,7 +55,7 @@ function dibujarGrafico(g) {
   // recta de Z en el óptimo
   if (g.optimo && g.optimo.recta) {
     const [a, b] = g.optimo.recta;
-    partes.push(`<line class="g-isoutilidad" x1="${px(a[0])}" y1="${py(a[1])}" x2="${px(b[0])}" y2="${py(b[1])}"><title>Recta de Z en el óptimo: ${esc(g.optimo.expresion)}</title></line>`);
+    partes.push(`<line class="g-isoutilidad" x1="${px(a[0])}" y1="${py(a[1])}" x2="${px(b[0])}" y2="${py(b[1])}"><title>Recta de Z</title></line>`);
   }
   // vértices no factibles (tenues) y factibles
   g.vertices.filter((v) => !v.factible).forEach((v) => {
@@ -89,7 +89,7 @@ function dibujarGrafico(g) {
 function leyendaGrafico(g) {
   const items = g.restricciones.map((r, i) => `<li><span class="leyenda-linea" style="background:${colorRestriccion(i)}"></span><b>${esc(r.etiqueta)}</b> ${menos(esc(r.expresion))}</li>`);
   items.push('<li><span class="leyenda-region"></span>Región factible</li>');
-  if (g.optimo && g.optimo.recta) items.push(`<li><span class="leyenda-iso"></span>Recta de Z en el óptimo: ${menos(esc(g.optimo.expresion))}</li>`);
+  if (g.optimo && g.optimo.recta) items.push('<li><span class="leyenda-iso"></span>Recta de Z</li>');
   items.push('<li><span class="leyenda-punto-opt"></span>Vértice óptimo</li>');
   items.push('<li><span class="leyenda-punto"></span>Vértice factible</li>');
   items.push('<li><span class="leyenda-punto-no"></span>Intersección no factible</li>');

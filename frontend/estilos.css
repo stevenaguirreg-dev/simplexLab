@@ -210,22 +210,22 @@ td.centro, th.centro { text-align: center; }
 .g-region { fill: rgba(139, 92, 246, 0.26); stroke: #a78bfa; stroke-width: 1.5; }
 .g-region-linea { stroke: #a78bfa; stroke-width: 4; stroke-linecap: round; }
 .g-restriccion { stroke-width: 2; }
-.g-isoutilidad { stroke: #22d3ee; stroke-width: 2; stroke-dasharray: 7 5; }
+.g-isoutilidad { stroke: #ee2222; stroke-width: 2; stroke-dasharray: 7 5; }
 .g-vertice { fill: #fff; stroke: #0b0f19; stroke-width: 2; }
-.g-vertice-opt { fill: #22d3ee; stroke: #0b0f19; stroke-width: 2; filter: drop-shadow(0 0 6px rgba(34, 211, 238, 0.9)); }
+.g-vertice-opt { fill: #ee2222; stroke: #0b0f19; stroke-width: 2; filter: drop-shadow(0 0 6px rgba(227, 21, 10, 0.9)); }
 .g-vertice-no { fill: none; stroke: #6b7280; stroke-width: 1.5; }
 .g-rotulo { font-family: var(--mono); font-size: 13px; font-weight: 600; paint-order: stroke; stroke: #0b0f19; stroke-width: 4px; }
 .g-etiqueta { fill: #e5e7eb; font-family: var(--mono); font-size: 11.5px; paint-order: stroke; stroke: #0b0f19; stroke-width: 4px; }
-.g-etiqueta-opt { fill: #67e8f9; font-weight: 600; }
+.g-etiqueta-opt { fill: #e51414; font-weight: 600; }
 .leyenda { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 8px; font-size: 13px; }
 .leyenda li { display: flex; align-items: center; gap: 10px; }
 .leyenda b { font-family: var(--mono); }
 .leyenda-linea { width: 22px; height: 3px; border-radius: 2px; flex: none; }
 .leyenda-region { width: 22px; height: 12px; background: rgba(139, 92, 246, 0.35); border: 1px solid #a78bfa; flex: none; }
-.leyenda-iso { width: 22px; height: 0; border-top: 2px dashed #22d3ee; flex: none; }
+.leyenda-iso { width: 22px; height: 0; border-top: 2px dashed #ee2222; flex: none; }
 .leyenda-punto, .leyenda-punto-opt, .leyenda-punto-no { width: 12px; height: 12px; border-radius: 50%; margin: 0 5px; flex: none; }
 .leyenda-punto { background: #fff; }
-.leyenda-punto-opt { background: #22d3ee; box-shadow: 0 0 6px #22d3ee; }
+.leyenda-punto-opt { background: #ee2222; box-shadow: 0 0 6px #e71010; }
 .leyenda-punto-no { border: 1.5px solid #6b7280; }
 
 /* ---------- ventana emergente ---------- */
